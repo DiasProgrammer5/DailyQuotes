@@ -1,0 +1,42 @@
+#bg_page {
+    background-color: blueviolet;
+}
+
+.card{
+    width: 40rem;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.quote{
+    color: blueviolet;
+    transition: 0.5s;
+    font-size:30px;
+    padding-left:10px;
+    transition-timing-function: ease-in;
+    font-family: 'Roboto', sans-serif;
+}
+
+.quote:hover{
+    opacity: 0.6;
+}
+
+.quote_box{
+    padding:3rem;
+    transition: 0.5s;
+    transition-timing-function: ease-in;
+}
+
+.author{
+    color: blueviolet;
+    padding:20px;
+    font-size:20px;
+    transition: 0.5s;
+    transition-timing-function: ease-in;
+    font-family: 'Open Sans Condensed', sans-serif;
+}
+
+.author:hover{
+    opacity: 0.8;
+}
